@@ -1,5 +1,7 @@
 # Thomas English Café: static site (HTML5 + Sass)
 
+📘 **[Website features guide](docs/index.html)**, a page-by-page tour with screenshots (`docs/`).
+
 A small, responsive, interactive website. All page copy lives in one **encrypted JSON** file. The browser decrypts it and renders it at runtime.
 
 ## Folder
@@ -70,6 +72,7 @@ The header is dark navy (#00203F). The links, phone number, menu button and site
 
 ## Temporary reference site (GitHub Pages)
 `.github/workflows/pages.yml` publishes the public files (HTML, css, js, data, icons, img) when you run it by hand from the **Actions** tab (**Run workflow**).
-It doesn't run on push, because the repo is private and GitHub Pages on the free plan needs a public repo.
+It doesn't run automatically on push.
+Live preview: https://uidamaljith.github.io/ThomasEnlishCafe/ · Features guide: https://uidamaljith.github.io/ThomasEnlishCafe/docs/
 It also adds a `robots.txt` that blocks search engines while this is a reference build.
 One-time setup: in the GitHub repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.

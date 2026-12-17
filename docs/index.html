@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website features guide | Thomas English Café</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #00203F; --navy2: #003466; --gold: #CD9C36; --gold3: #FBC75E; --ink: #0E1726; --gray: #5A6474; --mist: #E6E0D4; --paper: #FBF8F2; --cream: #F4EDE0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 400 17px/1.65 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+    a { color: var(--navy2); }
+    header.top { background: var(--navy); color: #fff; padding: 28px 0 56px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .brandrow { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .brandrow img { height: 96px; display: block; }
+    .brandrow a.live { color: var(--navy); background: var(--gold); padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px; }
+    h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 400; letter-spacing: -.01em; line-height: 1.15; }
+    header.top h1 { font-size: clamp(36px, 5vw, 58px); margin: 40px 0 14px; }
+    header.top h1 em { color: var(--gold3); }
+    header.top p { color: rgba(255,255,255,.78); max-width: 720px; margin: 0; }
+    .meta { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .meta span { border: 1px solid rgba(251,199,94,.4); color: var(--gold3); border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 600; }
+    nav.toc { background: #fff; border: 1px solid var(--mist); border-radius: 20px; padding: 24px 28px; margin: -34px 0 48px; position: relative; box-shadow: 0 18px 48px -8px rgba(0,33,64,.08); }
+    nav.toc h2 { font-size: 15px; font-family: inherit; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin: 0 0 12px; }
+    nav.toc ol { margin: 0; padding-left: 20px; columns: 2 260px; column-gap: 40px; }
+    nav.toc li { margin: 4px 0; }
+    section.page { margin: 0 0 72px; }
+    section.page > h2 { font-size: clamp(30px, 3.6vw, 42px); margin: 0 0 8px; padding-top: 12px; border-top: 1px solid var(--mist); }
+    section.page > h2 small { display: block; font: 700 12px/1 "Plus Jakarta Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 20px 0 14px; }
+    section.page > p.lead { color: var(--gray); max-width: 760px; margin: 0 0 28px; }
+    .feature { display: grid; grid-template-columns: 1fr 1.35fr; gap: 36px; align-items: start; margin: 0 0 44px; }
+    .feature h3 { font-size: 25px; margin: 4px 0 10px; }
+    .feature ul { margin: 10px 0 0; padding-left: 20px; color: var(--gray); }
+    .feature li { margin: 6px 0; }
+    .feature p { margin: 0; color: var(--gray); }
+    figure { margin: 0; }
+    figure img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--mist); box-shadow: 0 18px 48px -8px rgba(0,33,64,.12); background: #fff; }
+    figure.phone img { max-width: 360px; margin: 0 auto; }
+    figcaption { font-size: 13px; color: var(--gray); margin-top: 10px; text-align: center; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--navy2); background: #E3F0FC; border-radius: 999px; padding: 3px 10px; margin: 0 6px 6px 0; }
+    .tech { background: #fff; border: 1px solid var(--mist); border-radius: 20px; padding: 28px; }
+    .tech dl { display: grid; grid-template-columns: 200px 1fr; gap: 10px 24px; margin: 0; }
+    .tech dt { font-weight: 700; }
+    .tech dd { margin: 0; color: var(--gray); }
+    .note { background: var(--cream); border-left: 3px solid var(--gold); padding: 16px 20px; border-radius: 0 12px 12px 0; color: var(--ink); margin-top: 20px; }
+    footer { background: var(--navy); color: rgba(255,255,255,.7); padding: 32px 0; font-size: 14px; }
+    @media (max-width: 860px) {
+      .feature, .pair { grid-template-columns: 1fr; gap: 18px; }
+      .tech dl { grid-template-columns: 1fr; gap: 4px; } .tech dd { margin-bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brandrow">
+      <img src="../img/logo.svg" alt="Thomas English Café">
+      <a class="live" href="../index.html">Open the website →</a>
+    </div>
+    <h1>Website features <em>guide</em></h1>
+    <p>A page-by-page tour of the redesigned Thomas English Café website: what each section does, how visitors interact with it, and how it’s built.</p>
+    <div class="meta"><span>5 pages + article page</span><span>Responsive: mobile · tablet · desktop</span><span>HTML5 · Sass · Vanilla JS</span><span>Iconsax line icons</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#global">Site-wide features</a></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#blog">Daily Blog</a></li>
+      <li><a href="#post">Blog article</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#responsive">Mobile &amp; tablet</a></li>
+      <li><a href="#tech">How it’s built</a></li>
+    </ol>
+  </nav>
+
+  <!-- ─────────── Global ─────────── -->
+  <section class="page" id="global">
+    <h2><small>Every page</small>Site-wide features</h2>
+    <p class="lead">These elements appear on every page and keep the experience consistent.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Navy header with the logo</h3>
+        <p>The dark navy header shows the full-colour logo as supplied. Its gold wordmark carries the business name, so no extra text sits beside it.</p>
+        <ul>
+          <li>Navigation, phone number and the “Free sample” button use white and gold text on the navy background.</li>
+          <li>The current page is highlighted in gold with an underline.</li>
+          <li>The header stays at the top while scrolling and shrinks slightly, with a soft shadow.</li>
+          <li>A dismissible announcement bar promotes the free first sample. It stays hidden for the rest of the visit once closed.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/01-home-hero.png" alt="Home page hero with navy header and logo" loading="lazy"><figcaption>Navy header, announcement bar and the Home hero</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Footer</h3>
+        <ul>
+          <li>A closing call to action (“Got a document that’s almost there?”) leading to the contact page.</li>
+          <li>Logo, a short about line, email, phone and location.</li>
+          <li>Quick links to services and pages.</li>
+          <li>Newsletter sign-up with friendly validation and a thank-you message.</li>
+          <li>Legal links and copyright.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/09-footer.png" alt="Website footer" loading="lazy"><figcaption>Footer with call to action, contacts and newsletter</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Small touches</h3>
+        <ul>
+          <li><b>Back-to-top button</b> with a ring that fills as you scroll down the page.</li>
+          <li><b>Scroll reveals:</b> sections fade gently into view, and headings appear word by word.</li>
+          <li><b>Toasts:</b> short confirmation messages, such as “Link copied”.</li>
+          <li><b>Loader:</b> a steaming coffee cup and “Brewing your page…” while content loads.</li>
+          <li><b>Reduced motion:</b> visitors who ask their device for less motion get a calm, static version.</li>
+          <li><b>Accessibility:</b> skip link, visible focus states, labelled buttons, keyboard-friendly tabs and menus.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/08-home-faq.png" alt="FAQ accordion" loading="lazy"><figcaption>FAQ accordion: one question open at a time, with smooth expand</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Home ─────────── -->
+  <section class="page" id="home">
+    <h2><small>index.html</small>Home</h2>
+    <p class="lead">The Home page introduces the café’s promise (native-sounding, clear English) and moves visitors toward a free sample.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Live editing demo</h3>
+        <p>A document card shows a real-world clumsy sentence, then types out the edited version in front of the visitor.</p>
+        <ul>
+          <li>Tags pop in to show what changed: grammar, tone, plain English, words saved.</li>
+          <li>Two editor’s notes then explain the edits, like a real editor would.</li>
+          <li>A <b>Replay</b> button plays the demo again.</li>
+          <li>The badge shows the translation languages.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/02-home-edit-demo.png" alt="Editing demo card with editor's notes" loading="lazy"><figcaption>The editing demo after it finishes typing</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Client strip</h3>
+        <p>Names of real organisations the team has written for (Changi Airport Group, XSQUARE Technologies, Singapore Pools, H3 Dynamics and more) scroll slowly across the page. Hovering pauses the scroll.</p>
+      </div>
+      <figure><img src="screenshots/03-home-clients.png" alt="Scrolling client names" loading="lazy"><figcaption>“Teams we’ve written for”</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Four core services</h3>
+        <p>Cards for Content Writing, Editing &amp; Proofreading, Technical Writing and Translation. Each card lists three key deliverables and links to that service’s tab on the Services page. Cards lift slightly on hover.</p>
+      </div>
+      <figure><img src="screenshots/04-home-services.png" alt="Service cards" loading="lazy"><figcaption>Service cards</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>“Not sure where to start?” picker</h3>
+        <p>Visitors pick what they’re working on (a thesis, a manual, website copy, an AI draft, a Korean/Mandarin/Malay document or spoken English). The site replies with a friendly recommendation and a button that opens the contact form with that service already selected.</p>
+      </div>
+      <figure><img src="screenshots/05-home-picker.png" alt="Service picker with an option selected" loading="lazy"><figcaption>The picker after choosing “A manual or SOP”</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Why clients stay with us</h3>
+        <p>Four honest promises (real editors, search-friendly writing, try first, deadlines kept), plus key figures that count up as they scroll into view: 24-hour reply, free sample, 100% refund guarantee, three Asian languages.</p>
+      </div>
+      <figure><img src="screenshots/06-home-why-stats.png" alt="Why section with statistics" loading="lazy"><figcaption>Promises and count-up figures</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>How it works, testimonial, blog and FAQ</h3>
+        <ul>
+          <li>Four numbered steps: Say hello, Free sample &amp; quote, We write &amp; edit, You review, we polish.</li>
+          <li>The client testimonial from Mr K.M. Chu.</li>
+          <li>The three latest Daily Blog articles.</li>
+          <li>A FAQ answering the most common questions.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/07-home-steps.png" alt="How it works steps" loading="lazy"><figcaption>“How it works” steps</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Services ─────────── -->
+  <section class="page" id="services">
+    <h2><small>services.html</small>Services</h2>
+    <p class="lead">One page that explains every service in depth without endless scrolling.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Service tabs</h3>
+        <p>Tabs switch between the four services instantly. Each panel includes:</p>
+        <ul>
+          <li>A short pitch and six deliverables.</li>
+          <li>“Ideal for” audience tags.</li>
+          <li>A personal note from the editors.</li>
+          <li>A button that requests a sample for that exact service.</li>
+        </ul>
+        <p style="margin-top:10px">The tabs work with arrow keys, and each one has its own link (for example <code>services.html#translation</code>), so a specific service can be shared directly.</p>
+      </div>
+      <figure><img src="screenshots/10-services-tabs.png" alt="Services page tabs" loading="lazy"><figcaption>Technical Writing tab selected</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Pricing toggle</h3>
+        <p>A sliding switch changes the three plans between <b>One-off project</b> and <b>Ongoing content</b>. No prices are shown: every plan leads to a personal quote, which matches how the business actually works. The recommended plan is highlighted in navy.</p>
+        <p style="margin-top:10px">Below are extra services (English speaking coaching, IELTS &amp; academic writing, design support) and a services FAQ.</p>
+      </div>
+      <figure><img src="screenshots/11-services-pricing.png" alt="Pricing plans with toggle" loading="lazy"><figcaption>Pricing set to “Ongoing content”</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Blog ─────────── -->
+  <section class="page" id="blog">
+    <h2><small>blog.html</small>Daily Blog: “The Daily Edit”</h2>
+    <p class="lead">Practical writing lessons that build search visibility and show expertise.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Featured article and article grid</h3>
+        <ul>
+          <li>An editor’s pick is shown large at the top.</li>
+          <li>Each article card shows category, reading time, date and author.</li>
+          <li>“Show more articles” reveals the rest.</li>
+          <li>A newsletter box invites visitors to get one tip every weekday.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/12-blog-list.png" alt="Blog list page" loading="lazy"><figcaption>Blog list with the featured article</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Live search and category filters</h3>
+        <p>Results update as you type (press <kbd>/</kbd> anywhere to jump to the search box). Category chips (Writing Tips, SEO &amp; GEO, Editing, Translation, Technical Writing, Academic) narrow the list. When nothing matches, a friendly message suggests asking the editors to write about it.</p>
+      </div>
+      <figure><img src="screenshots/13-blog-search.png" alt="Blog search results" loading="lazy"><figcaption>Searching for “seo”</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Post ─────────── -->
+  <section class="page" id="post">
+    <h2><small>post.html?slug=…</small>Blog article</h2>
+    <p class="lead">One template renders every article, with its own title, description and structured data for search engines.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Reading experience</h3>
+        <ul>
+          <li>A gold progress bar at the top shows how far you’ve read.</li>
+          <li>The sticky table of contents highlights the section you’re reading.</li>
+          <li>Share buttons copy the link or share to WhatsApp or Facebook.</li>
+          <li>Editor’s tips, pull quotes and an in-article “free sample” offer break up the text.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/15-post-reading.png" alt="Article with table of contents" loading="lazy"><figcaption>Table of contents tracking the current section</figcaption></figure>
+    </div>
+
+    <div class="pair">
+      <figure><img src="screenshots/14-post-head.png" alt="Article header" loading="lazy"><figcaption>Article header with category, date and reading time</figcaption></figure>
+      <figure><img src="screenshots/16-post-helpful.png" alt="Was this helpful" loading="lazy"><figcaption>“Was this helpful?” vote with a thank-you message</figcaption></figure>
+    </div>
+    <p class="note">Each article page also ends with an author box, previous/next links and three related articles, chosen from the same category first.</p>
+  </section>
+
+  <!-- ─────────── Portfolio ─────────── -->
+  <section class="page" id="portfolio">
+    <h2><small>portfolio.html</small>Portfolio</h2>
+    <p class="lead">Real projects taken from the existing website and the older portfolio site. No invented samples.</p>
+
+    <div class="feature">
+      <div>
+        <h3>18 real client projects</h3>
+        <p>Projects include manuals for XSQUARE’s autonomous guided vehicles, H3 Dynamics’ unmanned aircraft operations manual, Changi Airport’s iKiosk guides, Singapore Pools’ templates and training, plus white papers, proposals and design work.</p>
+        <ul>
+          <li>Filters: Manuals &amp; guides, White papers, Proposals &amp; copy, Editing &amp; training, Design.</li>
+          <li>Every card shows the client, document type and deliverables.</li>
+          <li>A link opens the older portfolio site with sample PDFs.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/17-portfolio-grid.png" alt="Portfolio grid" loading="lazy"><figcaption>Project grid</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Project details pop-up</h3>
+        <p>“Project details” opens a pop-up listing what was delivered and the four-step roadmap the team follows: Discovery, Planning, Execution, Maintenance. It closes with the ✕ button, the Escape key or a click outside.</p>
+      </div>
+      <figure><img src="screenshots/18-portfolio-modal.png" alt="Project details pop-up" loading="lazy"><figcaption>XSQUARE Technologies project details</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Contact ─────────── -->
+  <section class="page" id="contact">
+    <h2><small>contact.html</small>Contact</h2>
+    <p class="lead">A warm, low-pressure way to ask for a free sample and quote.</p>
+
+    <div class="feature">
+      <div>
+        <h3>Contact options and live clocks</h3>
+        <ul>
+          <li>Tap to call, tap to email, and a button that copies the address.</li>
+          <li>Live clocks for Kochi, Singapore and Seoul, with a human status (“at our desks”, “winding down”, “probably asleep”), so clients know when to expect a reply.</li>
+        </ul>
+      </div>
+      <figure><img src="screenshots/19-contact.png" alt="Contact page" loading="lazy"><figcaption>Contact page</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Three-step sample request form</h3>
+        <ul>
+          <li><b>About you:</b> name, email, company.</li>
+          <li><b>Your project:</b> service (pre-selected when arriving from a service or the picker), word count, deadline.</li>
+          <li><b>The details:</b> drag-and-drop file upload, a message with character counter, and a consent tick box.</li>
+        </ul>
+        <p style="margin-top:10px">Errors are explained kindly (“We’d love to know what to call you”). A summary appears before sending, and a personal thank-you uses the visitor’s first name.</p>
+      </div>
+      <figure><img src="screenshots/21-contact-summary.png" alt="Contact form final step with summary" loading="lazy"><figcaption>Step 3 with the summary</figcaption></figure>
+    </div>
+
+    <div class="pair">
+      <figure><img src="screenshots/20-contact-validation.png" alt="Form validation" loading="lazy"><figcaption>Friendly validation messages</figcaption></figure>
+      <figure><img src="screenshots/22-contact-success.png" alt="Form success message" loading="lazy"><figcaption>Personal thank-you after sending</figcaption></figure>
+    </div>
+    <div class="feature" style="margin-top:36px">
+      <div>
+        <h3>“Where we are” map</h3>
+        <p>A stylised map shows the Kochi home base and the regions served (Singapore, Kuala Lumpur, Seoul), with gently pulsing pins. A short FAQ explains what happens after sending.</p>
+      </div>
+      <figure><img src="screenshots/23-contact-map.png" alt="Map of regions served" loading="lazy"><figcaption>Regions served</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ─────────── Responsive ─────────── -->
+  <section class="page" id="responsive">
+    <h2><small>All devices</small>Mobile &amp; tablet</h2>
+    <p class="lead">Every page was checked at mobile (375–390px), tablet (834px) and desktop (1440px) widths with no sideways scrolling.</p>
+    <div class="pair">
+      <figure class="phone"><img src="screenshots/24-mobile-home.png" alt="Home page on mobile" loading="lazy"><figcaption>Home on mobile</figcaption></figure>
+      <figure class="phone"><img src="screenshots/25-mobile-menu.png" alt="Mobile menu" loading="lazy"><figcaption>Full-screen mobile menu</figcaption></figure>
+    </div>
+    <figure style="margin-top:28px"><img src="screenshots/26-tablet-services.png" alt="Services page on tablet" loading="lazy" style="max-width:560px;margin:0 auto"><figcaption>Services on tablet</figcaption></figure>
+  </section>
+
+  <!-- ─────────── Tech ─────────── -->
+  <section class="page" id="tech">
+    <h2><small>Under the hood</small>How it’s built</h2>
+    <div class="tech">
+      <dl>
+        <dt>Markup</dt><dd>Semantic HTML5: header, nav, main, article, section, footer, and one H1 per page.</dd>
+        <dt>Styles</dt><dd>Sass split into tokens, mixins, base, header, footer, components and pages, compiled to one CSS file. Brand colours come from the logo reference.</dd>
+        <dt>Typography</dt><dd>Two font families only: Fraunces (serif) for titles and Plus Jakarta Sans for body text, each with several weights and italics.</dd>
+        <dt>Icons</dt><dd>Iconsax Linear icons (MIT licence) as one SVG sprite.</dd>
+        <dt>Content</dt><dd>All text lives in one JSON file, encrypted (AES-256-GCM) and decrypted in the browser. This stops casual copying of the raw content; it isn’t real secrecy.</dd>
+        <dt>SEO</dt><dd>Each page has its own title and description, canonical URL, Open Graph tags, structured data (business, FAQ, services, blog, articles, breadcrumbs) and breadcrumbs. The temporary preview is hidden from search engines.</dd>
+        <dt>Hosting</dt><dd>Static files on GitHub Pages for preview. Ready to move to WordPress (content) with a React front end.</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Thomas English Café: website features guide. Screenshots taken from the current build.</div></footer>
+</body>
+</html>

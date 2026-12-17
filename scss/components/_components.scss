@@ -136,7 +136,11 @@ button.chip { cursor: pointer; transition: background .2s, color .2s, transform 
   opacity: 0; transform: translateY(20px); pointer-events: none; transition: .3s $ease;
   &.show { opacity: 1; transform: none; pointer-events: auto; }
   &:hover { background: $gold-300; }
-  svg.ring { position: absolute; inset: -4px; width: 58px; height: 58px; transform: rotate(-90deg); circle { fill: none; stroke: $navy-900; stroke-width: 2; stroke-dasharray: 170; stroke-dashoffset: var(--off, 170); } }
+  // Progress ring: centred exactly on the button (max-width reset beats the global svg rule)
+  svg.ring { position: absolute; top: 50%; left: 50%; width: 58px; height: 58px; max-width: none; margin: -29px 0 0 -29px; transform: rotate(-90deg); pointer-events: none;
+    circle { fill: none; stroke-width: 2.5; }
+    .track { stroke: rgba($gold-500, .28); }
+    .bar { stroke: $navy-900; stroke-linecap: round; stroke-dasharray: 170; stroke-dashoffset: var(--off, 170); } }
 }
 .loader {
   min-height: 70vh; display: grid; place-items: center; text-align: center; color: $navy-900;

@@ -2,8 +2,7 @@
 # Only public files are published: _src/ (plain-text content), scss/, tools/ and node_modules/ are left out.
 name: Deploy reference site to GitHub Pages
 
-# Manual only: the repo is private, and GitHub Pages needs a public repo on the free plan.
-# Run it from the Actions tab once the repo is public (or on a paid plan) and Pages is set to "GitHub Actions".
+# Manual only: run it from the Actions tab (Run workflow) to publish the latest main.
 on:
   workflow_dispatch:
 
@@ -28,7 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html _site/
-          cp -r css js data icons img _site/
+          cp -r css js data icons img docs _site/
           # Temporary reference site: keep it out of search engines
           printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
           touch _site/.nojekyll

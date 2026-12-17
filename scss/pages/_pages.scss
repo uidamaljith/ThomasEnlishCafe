@@ -16,14 +16,15 @@
   .typing::after { content: ""; display: inline-block; width: 2px; height: 1em; background: $gold-500; margin-left: 2px; vertical-align: -3px; animation: blink 1s steps(1) infinite; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; .chip { opacity: 0; transform: translateY(8px); transition: .4s $ease; } }
   &.done .tags .chip { opacity: 1; transform: none; @for $i from 2 through 4 { &:nth-child(#{$i}) { transition-delay: #{($i - 1) * .08}s; } } }
-  .margin-note { position: absolute; right: -26px; max-width: 250px; background: $navy-950; color: $white; border-radius: $radius-md $radius-md 4px $radius-md; padding: 12px 16px;
-    font: italic 400 15px/1.45 $serif; box-shadow: $shadow-lift; opacity: 0; transform: translateY(10px) rotate(-1.5deg); transition: .5s $ease;
-    &.show { opacity: 1; transform: rotate(-1.5deg); }
+  // Editor's notes: sit inside the card under the tags, side by side (stacked on mobile), so nothing overlaps text
+  .margin-note { display: inline-block; vertical-align: top; width: calc(50% - 6px); margin-top: 16px; background: $navy-950; color: $white; border-radius: $radius-md $radius-md 4px $radius-md; padding: 12px 16px;
+    font: italic 400 15px/1.45 $serif; box-shadow: $shadow-soft; opacity: 0; transform: translateY(10px); transition: .5s $ease; overflow-wrap: break-word;
+    &.show { opacity: 1; transform: none; }
     b { display: block; font: 700 10px/1 $sans; letter-spacing: .14em; text-transform: uppercase; color: $gold-300; font-style: normal; margin-bottom: 6px; }
-    &.n1 { top: 40px; } &.n2 { bottom: 70px; transform: translateY(10px) rotate(1.5deg); &.show { transform: rotate(1.5deg); } }
-    @include down(laptop) { right: 10px; } @include down(mobile) { position: static; max-width: none; margin-top: 12px; transform: none !important; } }
+    &.n2 { margin-left: 12px; }
+    @include down(mobile) { display: block; width: auto; &.n2 { margin-left: 0; margin-top: 10px; } } }
   .badge { position: absolute; left: -26px; bottom: -24px; display: flex; align-items: center; gap: 12px; background: $navy-900; color: $white; border-radius: $radius-full; padding: 14px 20px 14px 18px; font: 600 14px/1 $sans; box-shadow: $shadow-lift; animation: bob 5s ease-in-out infinite;
-    .ico { color: $gold-300; font-size: 20px; } @include down(mobile) { left: 12px; } }
+    .ico { color: $gold-300; font-size: 20px; } @include down(tablet) { position: static; display: inline-flex; margin-top: 16px; animation: none; box-shadow: none; } }
   .replay { background: none; border: 0; color: $gray-400; font: 600 12px/1 $sans; display: inline-flex; gap: 6px; align-items: center; &:hover { color: $navy-900; } }
   @include down(mobile) { padding: 22px 20px 30px; .after p { font-size: 22px; } .bar .file { display: none; } }
 }
@@ -33,8 +34,10 @@
 .clients { border-top: 1px solid $mist; border-bottom: 1px solid $mist; padding: 32px 0; overflow: hidden;
   .row { display: flex; align-items: center; gap: 48px; @include down(mobile) { flex-direction: column; align-items: flex-start; gap: 16px; } }
   .t-eyebrow { color: $gray-400; white-space: nowrap; } }
-.marquee { flex: 1; overflow: hidden; width: 100%; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  ul { display: flex; gap: 56px; margin: 0; padding: 0; list-style: none; width: max-content; animation: marq 38s linear infinite; }
+.marquee { flex: 1; min-width: 0; overflow: hidden; width: 100%; mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  // Each name carries its own spacing so the first one starts fully visible and the loop stays seamless
+  li { padding: 0 28px; }
+  ul { display: flex; gap: 0; margin: 0; padding: 0; list-style: none; width: max-content; animation: marq 38s linear infinite; }
   li { font: 400 22px/1 $serif; color: $gray-600; opacity: .75; white-space: nowrap; }
   &:hover ul { animation-play-state: paused; } }
 @keyframes marq { to { transform: translateX(-50%); } }

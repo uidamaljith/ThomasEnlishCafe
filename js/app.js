@@ -81,10 +81,10 @@
             <p class="msg" aria-live="polite"></p>
           </div>
         </div>
-        <div class="legal"><span>© ${new Date().getFullYear()} ${esc(site.name)} · ${esc(site.reg)}</span><nav aria-label="Legal">${f.legal.map((l) => `<a href="#">${esc(l)}</a>`).join("")}</nav></div>
+        <div class="legal"><span>© ${new Date().getFullYear()} ${esc(site.name)}. All rights reserved.</span><nav aria-label="Legal">${f.legal.map((l) => `<a href="#">${esc(l)}</a>`).join("")}</nav></div>
       </div>
     </footer>
-    <button class="to-top" aria-label="Back to top"><svg class="ring" viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="27"/></svg>${ico("arrow-up")}</button>
+    <button class="to-top" aria-label="Back to top"><svg class="ring" viewBox="0 0 58 58" aria-hidden="true"><circle class="track" cx="29" cy="29" r="27"/><circle class="bar" cx="29" cy="29" r="27"/></svg>${ico("arrow-up")}</button>
     <div class="toast" role="status" aria-live="polite"></div>`;
   }
 
@@ -396,7 +396,7 @@
   }
 
   function chrome() {
-    const hdr = $(".site-header"), top = $(".to-top"), ring = $(".to-top circle");
+    const hdr = $(".site-header"), top = $(".to-top"), ring = $(".to-top circle.bar");
     const onScroll = () => {
       hdr.classList.toggle("scrolled", scrollY > 10);
       const p = scrollY / (document.documentElement.scrollHeight - innerHeight || 1);
