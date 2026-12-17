@@ -50,7 +50,74 @@
     .tech dd { margin: 0; color: var(--gray); }
     .note { background: var(--cream); border-left: 3px solid var(--gold); padding: 16px 20px; border-radius: 0 12px 12px 0; color: var(--ink); margin-top: 20px; }
     footer { background: var(--navy); color: rgba(255,255,255,.7); padding: 32px 0; font-size: 14px; }
-    @media (max-width: 860px) {
+    /* ── Quotation ── */
+    .quote-sheet { background: #fff; border: 1px solid var(--mist); border-radius: 20px; padding: 40px; }
+    .q-head { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 2px solid var(--navy); }
+    .q-head h3 { font-size: 34px; margin: 0 0 6px; }
+    .q-head .q-meta { text-align: right; font-size: 15px; color: var(--gray); }
+    .q-head .q-meta b { color: var(--ink); }
+    .q-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0 8px; font-size: 15px; }
+    .q-parties h4 { font: 700 12px/1 "Plus Jakarta Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
+    .q-parties p { margin: 0; color: var(--ink); }
+    table.q { width: 100%; border-collapse: collapse; margin: 22px 0 0; font-size: 15px; }
+    table.q caption { text-align: left; font: 400 23px/1.2 Fraunces, Georgia, serif; padding: 0 0 10px; color: var(--navy2); }
+    table.q th, table.q td { padding: 12px 14px; border-bottom: 1px solid var(--mist); text-align: left; vertical-align: top; }
+    table.q thead th { background: var(--navy); color: #fff; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+    table.q thead th:first-child { border-radius: 10px 0 0 0; } table.q thead th:last-child { border-radius: 0 10px 0 0; }
+    table.q td.num, table.q th.num { text-align: right; white-space: nowrap; }
+    table.q td small { display: block; color: var(--gray); margin-top: 3px; }
+    table.q tr.total td { background: var(--cream); font-weight: 700; border-bottom: 0; }
+    table.q tr.total td.num { color: var(--navy2); font-size: 17px; }
+    .q-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .q-card { border: 1px solid var(--mist); border-radius: 16px; padding: 20px 22px; }
+    .q-card.alt { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .q-card h4 { margin: 0 0 4px; font: 700 12px/1.2 "Plus Jakarta Sans", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+    .q-card .amt { font: 400 34px/1.1 Fraunces, Georgia, serif; margin: 8px 0 4px; }
+    .q-card p { margin: 0; font-size: 14px; color: var(--gray); } .q-card.alt p { color: rgba(255,255,255,.75); }
+    .nb { margin-top: 24px; background: #FDE6E0; border-left: 3px solid #E8312A; padding: 14px 18px; border-radius: 0 12px 12px 0; font-size: 15px; }
+    .sign { margin-top: 44px; display: flex; justify-content: flex-end; }
+    .sign div { min-width: 280px; border-top: 1px solid var(--ink); padding-top: 12px; font-size: 15px; line-height: 1.6; }
+    .sign b { display: block; font-size: 17px; letter-spacing: .06em; }
+    @media screen and (max-width: 860px) { .q-parties, .q-summary { grid-template-columns: 1fr; } .q-head .q-meta { text-align: left; } .quote-sheet { padding: 24px; } }
+
+    /* ── Print / PDF ── */
+    @page { size: A4; margin: 12mm 12mm 14mm; }
+    @media print {
+      body { font-size: 12.5px; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .wrap { max-width: none; padding: 0; }
+      header.top { padding: 22px 26px 44px; border-radius: 14px; }
+      header.top h1 { font-size: 40px; margin-top: 26px; }
+      nav.toc { box-shadow: none; margin: -28px 18px 28px; }
+      section.page { margin-bottom: 28px; break-before: page; }
+      section#global { break-before: auto; }
+      section.page > h2 { font-size: 30px; }
+      .feature { grid-template-columns: 1fr 1.25fr; gap: 22px; margin-bottom: 22px; break-inside: avoid; }
+      .feature h3 { font-size: 19px; }
+      .pair, figure, .tech, .note { break-inside: avoid; }
+      figure img { box-shadow: none; border-radius: 10px; }
+      figure.phone img { max-width: 230px; }
+      #responsive figure:not(.phone) img { max-width: 300px !important; }
+      #responsive figure.phone img { max-width: 190px; }
+      #responsive figure { margin-top: 12px !important; }
+      /* Quotation on one page */
+      #quotation > h2 { display: none; }
+      table.q td small { font-size: 10.5px; margin-top: 1px; }
+      .q-parties p { line-height: 1.45; }
+      .q-head { padding-bottom: 10px; } .q-head h3 { font-size: 22px; }
+      .q-parties { margin: 14px 0 0; font-size: 12px; }
+      table.q { margin-top: 12px; font-size: 12px; }
+      table.q caption { font-size: 16px; padding-bottom: 4px; }
+      table.q th, table.q td { padding: 6px 10px; }
+      table.q tr.total td.num { font-size: 14px; }
+      .q-summary { margin-top: 12px; gap: 12px; } .q-card { padding: 10px 14px; } .q-card .amt { font-size: 22px; margin: 2px 0; }
+      .nb { margin-top: 14px; padding: 10px 14px; font-size: 12px; }
+      .sign { margin-top: 10px; } .sign div { font-size: 12px; padding-top: 8px; line-height: 1.45; }
+      .quote-sheet { border: 0; padding: 0; }
+      table.q, .q-summary, .nb, .sign { break-inside: avoid; }
+      a { text-decoration: none; }
+      footer { display: none; }
+    }
+    @media screen and (max-width: 860px) {
       .feature, .pair { grid-template-columns: 1fr; gap: 18px; }
       .tech dl { grid-template-columns: 1fr; gap: 4px; } .tech dd { margin-bottom: 12px; }
     }
@@ -61,7 +128,7 @@
   <div class="wrap">
     <div class="brandrow">
       <img src="../img/logo.svg" alt="Thomas English Café">
-      <a class="live" href="../index.html">Open the website →</a>
+      <a class="live" href="https://uidamaljith.github.io/ThomasEnlishCafe/">Open the website →</a>
     </div>
     <h1>Website features <em>guide</em></h1>
     <p>A page-by-page tour of the redesigned Thomas English Café website: what each section does, how visitors interact with it, and how it’s built.</p>
@@ -372,7 +439,6 @@
         <dt>Icons</dt><dd>Iconsax Linear icons (MIT licence) as one SVG sprite.</dd>
         <dt>Content</dt><dd>All text lives in one JSON file, encrypted (AES-256-GCM) and decrypted in the browser. This stops casual copying of the raw content; it isn’t real secrecy.</dd>
         <dt>SEO</dt><dd>Each page has its own title and description, canonical URL, Open Graph tags, structured data (business, FAQ, services, blog, articles, breadcrumbs) and breadcrumbs. The temporary preview is hidden from search engines.</dd>
-        <dt>Hosting</dt><dd>Static files on GitHub Pages for preview. Ready to move to WordPress (content) with a React front end.</dd>
       </dl>
     </div>
   </section>

@@ -39,8 +39,11 @@
   li { padding: 0 28px; }
   ul { display: flex; gap: 0; margin: 0; padding: 0; list-style: none; width: max-content; animation: marq 38s linear infinite; }
   li { font: 400 22px/1 $serif; color: $gray-600; opacity: .75; white-space: nowrap; }
-  &:hover ul { animation-play-state: paused; } }
+  &:hover ul, &:focus-within ul { animation-play-state: paused; } }
 @keyframes marq { to { transform: translateX(-50%); } }
+// The client carousel keeps moving even when the device asks for reduced motion
+// (e.g. Windows "Show animations" off), just more slowly; hovering still pauses it.
+@media (prefers-reduced-motion: reduce) { .marquee ul { animation: marq 70s linear infinite !important; } }
 
 // Service picker
 .picker { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; padding: 56px; border-radius: $radius-lg; background: $white; border: 1px solid $mist; box-shadow: $shadow-soft;
