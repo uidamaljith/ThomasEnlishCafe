@@ -1,0 +1,1320 @@
+{
+  "site": {
+    "name": "Thomas English Café",
+    "tagline": "Write · Edit · Translate",
+    "phone": "+65 8208 6393",
+    "phoneHref": "tel:+6582086393",
+    "email": "info@thomasecafe.com",
+    "address": "WhiteBerry Apartment, Infopark Road, Kochi 682030, India",
+    "addressShort": "Infopark Road, Kochi, India",
+    "contactPerson": "Geenu Ann",
+    "reg": "Business Reg. 53218128W",
+    "announce": "Hello! Your first sample is always on the house. Send us a page and see how we work.",
+    "nav": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "index.html"
+      },
+      {
+        "id": "services",
+        "label": "Services",
+        "href": "services.html"
+      },
+      {
+        "id": "blog",
+        "label": "Daily Blog",
+        "href": "blog.html"
+      },
+      {
+        "id": "portfolio",
+        "label": "Portfolio",
+        "href": "portfolio.html"
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "href": "contact.html"
+      }
+    ],
+    "cta": {
+      "label": "Free sample",
+      "href": "contact.html"
+    }
+  },
+  "footer": {
+    "headline": "Got a document that’s",
+    "accent": "almost there?",
+    "sub": "Most of ours start that way. Send it over and we’ll take it the rest of the way.",
+    "cta": {
+      "label": "Start a conversation",
+      "href": "contact.html"
+    },
+    "about": "A small team of English writers and editors with a big soft spot for clear sentences. We work with businesses, researchers and brands across Asia and beyond.",
+    "cols": [
+      {
+        "title": "What we do",
+        "links": [
+          [
+            "Content writing",
+            "services.html#content-writing"
+          ],
+          [
+            "Editing & proofreading",
+            "services.html#editing"
+          ],
+          [
+            "Technical writing",
+            "services.html#technical"
+          ],
+          [
+            "Translation",
+            "services.html#translation"
+          ],
+          [
+            "English coaching",
+            "services.html#more"
+          ]
+        ]
+      },
+      {
+        "title": "Around the café",
+        "links": [
+          [
+            "Daily Blog",
+            "blog.html"
+          ],
+          [
+            "Portfolio",
+            "portfolio.html"
+          ],
+          [
+            "How pricing works",
+            "services.html#pricing"
+          ],
+          [
+            "Contact",
+            "contact.html"
+          ]
+        ]
+      }
+    ],
+    "newsletter": {
+      "title": "The Daily Edit",
+      "text": "One small writing tip, every weekday morning. Takes 60 seconds to read, and we promise not to spam you.",
+      "placeholder": "you@company.com",
+      "thanks": "Lovely, you’re in! Look out for tomorrow’s tip."
+    },
+    "legal": [
+      "Privacy",
+      "Terms",
+      "Refund guarantee"
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Hello from the editors’ desk",
+      "title": "We help your words sound *native,* read *clear* and get *noticed.*",
+      "lead": "We’re Thomas English Café: writers, editors and translators who care about every sentence. Send us a blog post, a manual, a thesis or a Korean brochure, and we’ll return English that sounds like you on your best day.",
+      "primary": {
+        "label": "Try a free sample",
+        "href": "contact.html"
+      },
+      "secondary": {
+        "label": "See our work",
+        "href": "portfolio.html"
+      },
+      "trust": [
+        [
+          "gift",
+          "First sample free"
+        ],
+        [
+          "clock",
+          "We reply within 24 hours"
+        ],
+        [
+          "shield",
+          "Full refund if you’re unhappy"
+        ]
+      ],
+      "card": {
+        "file": "proposal_v3_FINAL(2).docx",
+        "before": "We are very much pleased to inform that our company have done the upgradation of the system.",
+        "after": "We’re pleased to share that we’ve upgraded our system.",
+        "accent": "upgraded",
+        "notes": [
+          "“Upgradation” isn’t used in standard English. “Upgrade” is cleaner.",
+          "Shorter and warmer: 18 words became 9."
+        ],
+        "tags": [
+          [
+            "navy",
+            "Grammar"
+          ],
+          [
+            "sky",
+            "Tone: warm"
+          ],
+          [
+            "gold",
+            "Plain English"
+          ],
+          [
+            "coral",
+            "−9 words"
+          ]
+        ],
+        "badge": "KO · ZH · MS → EN"
+      }
+    },
+    "clients": {
+      "label": "Teams we’ve written for",
+      "names": [
+        "Changi Airport Group",
+        "XSQUARE Technologies",
+        "Singapore Pools",
+        "H3 Dynamics",
+        "NEC",
+        "ASM Pacific",
+        "Grass Valley",
+        "Micro Focus",
+        "Vantage Point Security",
+        "Sivantos",
+        "IFIS",
+        "Measurement and Verification"
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Four crafts, *one obsession:* clear English.",
+      "lead": "Whether it’s one blog post or a 200-page manual, a real person writes or edits every word, and a second editor reads it before it reaches you.",
+      "link": {
+        "label": "Explore all services",
+        "href": "services.html"
+      }
+    },
+    "picker": {
+      "eyebrow": "Not sure where to start?",
+      "title": "Tell us what you have, *we’ll point the way.*",
+      "q1": "What are you working on?",
+      "options": [
+        {
+          "label": "A thesis or research paper",
+          "icon": "teacher",
+          "service": "editing",
+          "reply": "Academic editing is one of our favourite jobs. We’ll check grammar, flow and consistency against your style guide (APA, Chicago or your university’s)."
+        },
+        {
+          "label": "Website or blog content",
+          "icon": "pen",
+          "service": "content-writing",
+          "reply": "Let’s write content that people enjoy reading and that Google (and AI search) understands. We’ll start with a short brief."
+        },
+        {
+          "label": "A manual or SOP",
+          "icon": "doc-code",
+          "service": "technical",
+          "reply": "Technical writing it is. Clear steps, consistent terms and layouts your team will actually follow."
+        },
+        {
+          "label": "Something in Korean, Mandarin or Malay",
+          "icon": "translate",
+          "service": "translation",
+          "reply": "Our native-speaker translators will bring it into English, then an English editor makes it sound natural."
+        },
+        {
+          "label": "An AI draft that sounds robotic",
+          "icon": "magic",
+          "service": "editing",
+          "reply": "Very common these days! We’ll fact-check, restructure and rewrite it so it sounds like a person wrote it, because one did."
+        },
+        {
+          "label": "My spoken English",
+          "icon": "mic",
+          "service": "more",
+          "reply": "Our one-to-one coaching builds confidence for meetings, presentations and everyday conversation."
+        }
+      ],
+      "cta": "Send this to us"
+    },
+    "why": {
+      "eyebrow": "Why people stay with us",
+      "title": "Real editors. *Honest promises.*",
+      "lead": "AI can write a paragraph in a second. It can’t tell when a sentence sounds slightly off to a native ear. We can, and we enjoy fixing it.",
+      "items": [
+        [
+          "smile",
+          "People, not prompts",
+          "Every piece is written or edited by an experienced English writer. We use AI as a tool, never as the author."
+        ],
+        [
+          "seo",
+          "Found on Google and AI search",
+          "Clear headings, honest sources and FAQ structure: the things search engines and AI answers reward."
+        ],
+        [
+          "shield",
+          "Try us first, risk-free",
+          "A free sample before you commit, an NDA if you need one, and a full refund if you’re not happy."
+        ],
+        [
+          "coffee",
+          "Deadlines we actually keep",
+          "A personal quote within 24 hours and no surprise invoices. We take your deadline as seriously as you do."
+        ]
+      ],
+      "stats": [
+        {
+          "value": 24,
+          "suffix": "h",
+          "label": "to reply to every enquiry, with a personal quote"
+        },
+        {
+          "text": "Free",
+          "label": "sample before you spend a cent"
+        },
+        {
+          "value": 100,
+          "suffix": "%",
+          "label": "refund if you’re not satisfied, at any stage"
+        },
+        {
+          "value": 3,
+          "suffix": "",
+          "label": "Asian languages translated by native speakers"
+        }
+      ]
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "title": "From *“can you help?”* to done, in four easy steps.",
+      "items": [
+        [
+          "01",
+          "Say hello",
+          "Send us your document or a few lines about what you need. No forms longer than they need to be."
+        ],
+        [
+          "02",
+          "Free sample & quote",
+          "Within 24 hours you’ll get a personal quote and a short free sample, so you can see how we work."
+        ],
+        [
+          "03",
+          "We write & edit",
+          "Your writer gets to work, then a second editor checks accuracy, tone and consistency."
+        ],
+        [
+          "04",
+          "You review, we polish",
+          "You get tracked changes or a clean final version, and we keep refining until you’re happy."
+        ]
+      ]
+    },
+    "testimonial": {
+      "quote": "I am happy to recommend ThomasEcafe.com and you will benefit greatly from their experience and expertise.",
+      "name": "Mr K.M. Chu",
+      "role": "Head of Quality Engineering & Manufacturing Quality"
+    },
+    "blog": {
+      "eyebrow": "The Daily Edit",
+      "title": "A little writing advice, *every weekday.*",
+      "link": {
+        "label": "Visit the blog",
+        "href": "blog.html"
+      }
+    },
+    "faq": {
+      "eyebrow": "Good questions",
+      "title": "Things people *usually ask us.*",
+      "lead": "Can’t see your question? Call us or drop a message. A real person will answer, usually the same day.",
+      "items": [
+        [
+          "How much will my project cost?",
+          "Every document is different, so we send a personal quote based on length, complexity and deadline, usually within 24 hours. You’ll always know the price before we start."
+        ],
+        [
+          "Can I really get a free sample?",
+          "Yes. Send us a short excerpt and we’ll edit or write a sample at no cost. If you like it, we carry on. If not, no hard feelings."
+        ],
+        [
+          "Do you edit drafts written with AI?",
+          "All the time. We fact-check, restructure and rewrite AI drafts so they sound natural, accurate and like your brand."
+        ],
+        [
+          "Which languages do you translate?",
+          "Korean, Mandarin and Malay to English, and back again. Native speakers translate, then an English editor polishes the result."
+        ]
+      ]
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "Our services",
+      "title": "Writing that builds *trust,* and *traffic.*",
+      "lead": "One small, dedicated team for your writing, editing, documentation and translation. That means one consistent voice for your brand, and one person to call when you need help.",
+      "cta": {
+        "label": "Get a free sample",
+        "href": "contact.html"
+      }
+    },
+    "items": [
+      {
+        "id": "content-writing",
+        "num": "01",
+        "icon": "pen",
+        "tone": "navy",
+        "glyph": "¶",
+        "name": "Content Writing",
+        "title": "Content that ranks on Google, *and gets quoted by AI.*",
+        "text": "We research your topic and your readers, then write articles and pages in a natural, confident voice. Everything is structured for search engines and AI answers, without sounding like it was written for robots.",
+        "list": [
+          "SEO blog posts & pillar pages",
+          "Website & landing-page copy",
+          "Newsletters & email sequences",
+          "Case studies & white papers",
+          "Product descriptions",
+          "LinkedIn articles"
+        ],
+        "ideal": [
+          "SaaS & tech",
+          "Education",
+          "E-commerce",
+          "Professional services"
+        ],
+        "human": "We always ask who you’re writing for before we write a word."
+      },
+      {
+        "id": "editing",
+        "num": "02",
+        "icon": "edit",
+        "tone": "gold",
+        "glyph": "✓",
+        "name": "Editing & Proofreading",
+        "title": "Polished, publish-ready English, *every single time.*",
+        "text": "From a light proofread to a deep structural edit, we check grammar, tense, tone, clarity and consistency against Chicago, APA or your house style. You’ll get tracked changes and friendly margin notes that explain the why.",
+        "list": [
+          "Thesis & dissertation editing",
+          "Journal & research papers",
+          "Books & manuscripts",
+          "Business reports & proposals",
+          "Humanising AI drafts",
+          "Resumes & cover letters"
+        ],
+        "ideal": [
+          "Researchers",
+          "Students",
+          "Authors",
+          "Corporate teams"
+        ],
+        "human": "Our margin notes teach as they fix, so your next draft is stronger too."
+      },
+      {
+        "id": "technical",
+        "num": "03",
+        "icon": "doc-code",
+        "tone": "sky",
+        "glyph": "{ }",
+        "name": "Technical Writing",
+        "title": "Complex products, *explained simply.*",
+        "text": "Clear, structured documentation that cuts support tickets and speeds up onboarding. Our technical writers are comfortable with engineering, manufacturing and software, and with interviewing the engineers who built them.",
+        "list": [
+          "User & installation manuals",
+          "SOPs & work instructions",
+          "Online help & knowledge bases",
+          "Training material",
+          "Style guides & templates",
+          "Proposals & tenders"
+        ],
+        "ideal": [
+          "Manufacturing",
+          "Aviation",
+          "Software",
+          "Engineering"
+        ],
+        "human": "We write for the person holding the screwdriver, not the person who designed the screw."
+      },
+      {
+        "id": "translation",
+        "num": "04",
+        "icon": "translate",
+        "tone": "coral",
+        "glyph": "한",
+        "name": "Translation & Localisation",
+        "title": "Adapted for your readers, *not literal.*",
+        "text": "Native speakers translate between English and Korean, Mandarin or Malay, covering general and technical subjects. An English editor then polishes the result so it reads as if it was written in English from the start.",
+        "list": [
+          "Korean ↔ English",
+          "Mandarin ↔ English",
+          "Malay ↔ English",
+          "Website localisation",
+          "Technical documents",
+          "Bilingual editing"
+        ],
+        "ideal": [
+          "Korean businesses",
+          "Chinese exporters",
+          "Malaysian brands",
+          "Universities"
+        ],
+        "human": "Good translation keeps the meaning and the feeling, not just the words."
+      }
+    ],
+    "more": {
+      "eyebrow": "Beyond the page",
+      "title": "A few more ways *we can help.*",
+      "items": [
+        [
+          "mic",
+          "English speaking coaching",
+          "Relaxed one-to-one sessions to build confidence for meetings, presentations and everyday conversation."
+        ],
+        [
+          "teacher",
+          "IELTS & academic writing",
+          "Feedback on essays and statements of purpose, plus help with structure, from people who’ve read hundreds of them."
+        ],
+        [
+          "brush",
+          "Design support",
+          "Brochures, newsletters and simple web pages designed to make your new words look as good as they read."
+        ]
+      ]
+    },
+    "pricing": {
+      "eyebrow": "How pricing works",
+      "title": "Fair, upfront, *no surprises.*",
+      "lead": "No two documents are alike, so we don’t pretend they are. You’ll get a personal quote and agree it before we start.",
+      "modes": [
+        "One-off project",
+        "Ongoing content"
+      ],
+      "plans": [
+        [
+          {
+            "badge": "Start here",
+            "name": "Free sample",
+            "text": "Send a short excerpt. We edit or write a sample for free.",
+            "points": [
+              "No card, no commitment",
+              "Reply within 24 hours"
+            ],
+            "cta": "Request a sample"
+          },
+          {
+            "badge": "Most chosen",
+            "name": "Per project",
+            "text": "A fixed price per document, based on length, complexity and deadline.",
+            "points": [
+              "Price agreed before we start",
+              "Second-editor review included",
+              "Full refund guarantee"
+            ],
+            "cta": "Get my quote",
+            "featured": true
+          },
+          {
+            "badge": "Rush job?",
+            "name": "Priority",
+            "text": "Tight deadline? Tell us. We’ll say honestly whether we can do it well in time.",
+            "points": [
+              "Same-day reply",
+              "Dedicated editor",
+              "Clear delivery time"
+            ],
+            "cta": "Ask about timing"
+          }
+        ],
+        [
+          {
+            "badge": "Start here",
+            "name": "Trial month",
+            "text": "A few pieces to see if we’re the right fit for your content calendar.",
+            "points": [
+              "Content brief together",
+              "Free sample first"
+            ],
+            "cta": "Plan a trial"
+          },
+          {
+            "badge": "Most chosen",
+            "name": "Monthly retainer",
+            "text": "Your own writer and editor for blogs, docs or newsletters, every month.",
+            "points": [
+              "Editorial calendar & briefs",
+              "Priority turnaround",
+              "Monthly check-in call"
+            ],
+            "cta": "Talk to us",
+            "featured": true
+          },
+          {
+            "badge": "For teams",
+            "name": "Documentation partner",
+            "text": "Ongoing technical writing and updates for your product docs and SOPs.",
+            "points": [
+              "Style guide ownership",
+              "Version tracking",
+              "Training materials"
+            ],
+            "cta": "Let’s chat"
+          }
+        ]
+      ]
+    },
+    "faq": {
+      "eyebrow": "Before you ask",
+      "title": "Services, *in plain English.*",
+      "items": [
+        [
+          "What’s the difference between proofreading and editing?",
+          "Proofreading is the final polish: spelling, grammar and punctuation. Editing goes deeper, improving clarity, flow, tone and structure. Not sure which you need? Send us a page and we’ll tell you honestly."
+        ],
+        [
+          "Can you work with Korean or Mandarin documents?",
+          "Yes. Native speakers translate, then an English editor polishes, so you get accuracy and natural English."
+        ],
+        [
+          "Will my document stay confidential?",
+          "Always. We’re happy to sign an NDA, and we delete files on request once the job is done."
+        ],
+        [
+          "How do you handle SEO for blog posts?",
+          "We research keywords and search intent, agree a short brief with you, then write with helpful headings, a meta title and description, internal links and FAQ suggestions."
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Not sure which service *you need?*",
+      "text": "That’s completely normal. Send us your document and we’ll recommend the right service, with a free sample, within 24 hours.",
+      "label": "Ask an editor"
+    }
+  },
+  "blog": {
+    "hero": {
+      "eyebrow": "The Daily Edit",
+      "title": "Small writing lessons, *from working editors.*",
+      "lead": "One useful idea every weekday: clearer business English, content that gets found, and translation that sounds like a person. Grab a coffee and have a read."
+    },
+    "categories": [
+      "All",
+      "Writing Tips",
+      "SEO & GEO",
+      "Editing",
+      "Translation",
+      "Technical Writing",
+      "Academic"
+    ],
+    "featuredSlug": "write-content-ai-search-engines-cite",
+    "newsletter": {
+      "title": "Get *The Daily Edit* in your inbox.",
+      "text": "One short tip every weekday morning. Unsubscribe whenever you like, no hard feelings."
+    },
+    "posts": [
+      {
+        "slug": "write-content-ai-search-engines-cite",
+        "cat": "SEO & GEO",
+        "tone": "gold",
+        "glyph": "§",
+        "date": "2026-12-15",
+        "read": 8,
+        "title": "How to write content that AI search engines actually cite",
+        "excerpt": "AI Overviews and chatbots don’t quote the longest article. They quote the clearest one. Here’s the checklist our editors use every day.",
+        "body": [
+          {
+            "t": "p",
+            "c": "Search is changing in front of us. More and more questions get answered right on the results page, or inside ChatGPT, Gemini and Perplexity, before anyone clicks a link. So being the page those answers quote is a new kind of ranking."
+          },
+          {
+            "t": "p",
+            "c": "Here’s the good news. The same things that make writing easy for people to read make it easy for machines to quote. You don’t need tricks, just clarity."
+          },
+          {
+            "t": "h2",
+            "id": "answer-first",
+            "c": "1. Lead with the answer"
+          },
+          {
+            "t": "p",
+            "c": "AI systems pull short, self-contained passages. If your key answer is hiding in paragraph four after a long warm-up, it won’t be found. Put a clear one or two-sentence answer straight under each heading, then expand."
+          },
+          {
+            "t": "tip",
+            "c": "Write every section so its first 40–60 words could stand alone as a quoted answer."
+          },
+          {
+            "t": "h2",
+            "id": "structure",
+            "c": "2. Give it a structure machines can follow"
+          },
+          {
+            "t": "p",
+            "c": "Descriptive headings, short paragraphs, numbered steps and the odd table help both readers and AI models understand how your page fits together."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "Phrase headings the way real people ask questions.",
+              "Keep to one idea per paragraph, three or four sentences.",
+              "Add a short FAQ block for related questions."
+            ]
+          },
+          {
+            "t": "quote",
+            "c": "Clarity is the new keyword density. If a sentence can’t be quoted on its own, it won’t be."
+          },
+          {
+            "t": "h2",
+            "id": "evidence",
+            "c": "3. Show your evidence"
+          },
+          {
+            "t": "p",
+            "c": "Cite primary sources, put a date on statistics, and say how you know what you claim. Answer engines prefer content they can check against other sources, and so do your readers."
+          },
+          {
+            "t": "cta"
+          },
+          {
+            "t": "h2",
+            "id": "authorship",
+            "c": "4. Let people see who wrote it"
+          },
+          {
+            "t": "p",
+            "c": "Name the writer, show what they know, and keep an honest “updated on” date. These signals of experience and trust are increasingly how both search engines and readers decide whom to believe."
+          },
+          {
+            "t": "h2",
+            "id": "checklist",
+            "c": "5. Our 10-point checklist"
+          },
+          {
+            "t": "ul",
+            "c": [
+              "Answer the question in the first two sentences.",
+              "Use question-style headings.",
+              "Keep paragraphs under 80 words.",
+              "Cite and date every statistic.",
+              "Add FAQ and article schema.",
+              "Show the author’s name and expertise.",
+              "Include one original example.",
+              "Link to related, deeper guides.",
+              "Write helpful alt text for images.",
+              "Refresh the piece every quarter."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "seven-edits-business-email-native",
+        "cat": "Writing Tips",
+        "tone": "navy",
+        "glyph": "Aa",
+        "date": "2026-12-16",
+        "read": 6,
+        "title": "Seven small edits that make any business email sound native",
+        "excerpt": "Tiny fixes in tone, articles and word order that make your emails clearer, friendlier and more confident.",
+        "body": [
+          {
+            "t": "p",
+            "c": "Most emails we edit are 90% there. The last 10% is usually the same handful of habits. Fix these and your emails will instantly sound more natural."
+          },
+          {
+            "t": "h2",
+            "id": "kindly",
+            "c": "1. Swap “kindly do the needful”"
+          },
+          {
+            "t": "p",
+            "c": "It’s polite, but it sounds dated to many readers. Try “Could you please…” followed by the exact action you need."
+          },
+          {
+            "t": "h2",
+            "id": "revert",
+            "c": "2. “Revert” means go back"
+          },
+          {
+            "t": "p",
+            "c": "In most English-speaking countries, “revert” means returning to a previous state. Use “reply” or “get back to me” instead."
+          },
+          {
+            "t": "tip",
+            "c": "Read your email out loud. If you wouldn’t say it to a colleague, rewrite it."
+          },
+          {
+            "t": "h2",
+            "id": "shorter",
+            "c": "3. Say it in fewer words"
+          },
+          {
+            "t": "p",
+            "c": "“We would like to take this opportunity to inform you that…” becomes “Just to let you know…”. Your reader will thank you."
+          }
+        ]
+      },
+      {
+        "slug": "korean-english-literal-translation",
+        "cat": "Translation",
+        "tone": "sky",
+        "glyph": "한",
+        "date": "2026-12-12",
+        "read": 5,
+        "title": "Korean to English: why literal translation loses customers",
+        "excerpt": "Five examples of adapted translation that turned awkward phrasing into persuasive English.",
+        "body": [
+          {
+            "t": "p",
+            "c": "Korean marketing copy often relies on warmth, honorifics and context that don’t carry over word for word. Translate it literally and the result can feel stiff or oddly formal to English readers."
+          },
+          {
+            "t": "h2",
+            "id": "tone",
+            "c": "Keep the feeling, not the form"
+          },
+          {
+            "t": "p",
+            "c": "Our translators first ask what the sentence is trying to make the reader feel. Then they write that in English. That’s localisation in one sentence."
+          },
+          {
+            "t": "quote",
+            "c": "Translation keeps the meaning. Localisation keeps the meaning and the feeling."
+          }
+        ]
+      },
+      {
+        "slug": "em-dash-en-dash-hyphen",
+        "cat": "Editing",
+        "tone": "ivory",
+        "glyph": "—",
+        "date": "2026-12-11",
+        "read": 4,
+        "title": "Em dash, en dash or hyphen? A two-minute rule",
+        "excerpt": "The punctuation question our editors get asked most, with examples you can copy.",
+        "body": [
+          {
+            "t": "p",
+            "c": "Three lines that look almost the same, and three different jobs. Here’s the short version we give every client."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "Hyphen (-) joins words: well-known, user-friendly.",
+              "En dash (–) shows ranges: pages 10–24, 2025–2026.",
+              "Em dash (—) adds a dramatic pause, like this one, but use it sparingly."
+            ]
+          },
+          {
+            "t": "tip",
+            "c": "If you’re unsure, a comma or a full stop is almost always a safe choice."
+          }
+        ]
+      },
+      {
+        "slug": "writing-sops-people-follow",
+        "cat": "Technical Writing",
+        "tone": "gold",
+        "glyph": "{ }",
+        "date": "2026-12-10",
+        "read": 9,
+        "title": "Writing SOPs people actually follow: a field guide",
+        "excerpt": "Structure, numbering and plain-English verbs that cut errors on the factory floor.",
+        "body": [
+          {
+            "t": "p",
+            "c": "An SOP that nobody reads is just a very long risk. The best ones are short, numbered and start every step with a verb."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "One action per step.",
+              "Start with the verb: “Close the valve”, not “The valve should be closed”.",
+              "Put warnings before the step, not after."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "thesis-editing-checklist",
+        "cat": "Academic",
+        "tone": "coral",
+        "glyph": "∴",
+        "date": "2026-12-09",
+        "read": 7,
+        "title": "The thesis-editing checklist reviewers wish you’d used",
+        "excerpt": "Tense, hedging, citations and consistency: what to fix before you submit.",
+        "body": [
+          {
+            "t": "p",
+            "c": "After editing many theses, we see the same patterns. Fix these before you submit and your reviewers will focus on your ideas, not your commas."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "Keep tenses consistent in each section.",
+              "Hedge carefully: “suggests” rather than “proves”.",
+              "Use one citation style throughout.",
+              "Check that every abbreviation is defined once."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "humanising-ai-drafts",
+        "cat": "Editing",
+        "tone": "navy",
+        "glyph": "✦",
+        "date": "2026-12-08",
+        "read": 6,
+        "title": "Humanising AI drafts: what editors change first",
+        "excerpt": "The five tell-tale signs of machine-written copy, and how we rewrite them.",
+        "body": [
+          {
+            "t": "p",
+            "c": "AI drafts are a fine starting point. But readers can spot them quickly: the same sentence rhythm, vague claims and that oddly cheerful tone."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "Vary the sentence length.",
+              "Replace vague claims with specifics.",
+              "Cut filler like “in today’s fast-paced world”.",
+              "Add a real example or opinion.",
+              "Check every fact."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "phrases-to-retire-proposals",
+        "cat": "Writing Tips",
+        "tone": "sky",
+        "glyph": "@",
+        "date": "2026-12-05",
+        "read": 5,
+        "title": "Twelve phrases to retire from your proposals in 2027",
+        "excerpt": "“Please find attached” and eleven other habits that make persuasive writing weaker.",
+        "body": [
+          {
+            "t": "p",
+            "c": "Proposals win on clarity and confidence. These phrases quietly undermine both."
+          },
+          {
+            "t": "ul",
+            "c": [
+              "“Please find attached” → “I’ve attached…”",
+              "“At this point in time” → “Now”",
+              "“We are a leading provider” → say what you actually do"
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "faq-sections-featured-snippets",
+        "cat": "SEO & GEO",
+        "tone": "gold",
+        "glyph": "?",
+        "date": "2026-12-04",
+        "read": 7,
+        "title": "FAQ sections that win featured snippets",
+        "excerpt": "How to phrase questions and answers so Google and AI assistants quote them word for word.",
+        "body": [
+          {
+            "t": "p",
+            "c": "A great FAQ answers one real question in two or three sentences, then stops. That’s exactly the shape search engines love to quote."
+          },
+          {
+            "t": "tip",
+            "c": "Start each answer with a direct “Yes”, “No” or a one-line definition."
+          }
+        ]
+      }
+    ]
+  },
+  "portfolio": {
+    "hero": {
+      "eyebrow": "Portfolio",
+      "title": "Documents teams *actually use.*",
+      "lead": "Operations manuals, user guides, white papers and proposals we’ve written and edited for companies in Singapore and beyond, from Changi Airport to H3 Dynamics. Most client files are confidential, so just ask and we’ll share samples close to your project."
+    },
+    "filters": [
+      "All",
+      "Manuals & guides",
+      "White papers",
+      "Proposals & copy",
+      "Editing & training",
+      "Design"
+    ],
+    "items": [
+      {
+        "id": "xsquare",
+        "cat": "Manuals & guides",
+        "tone": "navy",
+        "glyph": "AGV",
+        "client": "XSQUARE Technologies",
+        "title": "Autonomous guided vehicle manuals",
+        "type": "Operations & service manuals",
+        "text": "Operations, administration and service manuals for XSQUARE’s autonomous guided vehicles, written for operators and field engineers.",
+        "deliverables": [
+          "Operations & administration manual",
+          "Service manuals",
+          "Version-controlled releases"
+        ]
+      },
+      {
+        "id": "h3d",
+        "cat": "Manuals & guides",
+        "tone": "sky",
+        "glyph": "UAV",
+        "client": "H3 Dynamics",
+        "title": "Unmanned aircraft operations manual",
+        "type": "Operations manual",
+        "text": "An operations manual for H3 Dynamics’ unmanned aircraft, covering beyond-visual-line-of-sight (BVLOS) flight operations.",
+        "deliverables": [
+          "Operations manual",
+          "Procedures & checklists"
+        ]
+      },
+      {
+        "id": "changi",
+        "cat": "Manuals & guides",
+        "tone": "gold",
+        "glyph": "CMS",
+        "client": "Changi Airport",
+        "title": "iKiosk content management system guides",
+        "type": "User & administrator guides",
+        "text": "A user guide and an administrator guide for the iKiosk Content Management System at Changi Airport.",
+        "deliverables": [
+          "User guide",
+          "Administrator guide"
+        ]
+      },
+      {
+        "id": "gbjm",
+        "cat": "Manuals & guides",
+        "tone": "ivory",
+        "glyph": "PVD",
+        "client": "GBJM Technology",
+        "title": "PVD coating machine manual",
+        "type": "Operations manual",
+        "text": "A step-by-step operations manual for a PVD coating machine, written for shop-floor operators.",
+        "deliverables": [
+          "Operations manual"
+        ]
+      },
+      {
+        "id": "mv",
+        "cat": "Manuals & guides",
+        "tone": "sky",
+        "glyph": "SOP",
+        "client": "Measurement and Verification",
+        "title": "Standard operating procedures",
+        "type": "SOPs",
+        "text": "Standard operating procedures that turn expert know-how into steps any team member can follow.",
+        "deliverables": [
+          "SOPs"
+        ]
+      },
+      {
+        "id": "mediaconcepts",
+        "cat": "Manuals & guides",
+        "tone": "coral",
+        "glyph": "CMS",
+        "client": "Media Concepts",
+        "title": "CMS user guide",
+        "type": "User guide",
+        "text": "A clear user guide for Media Concepts’ content management system.",
+        "deliverables": [
+          "CMS user guide"
+        ]
+      },
+      {
+        "id": "vantage",
+        "cat": "Manuals & guides",
+        "tone": "navy",
+        "glyph": "{ }",
+        "client": "Vantage Point Security",
+        "title": "Cybersecurity vulnerability reports",
+        "type": "Technical reports",
+        "text": "Cybersecurity vulnerability reports delivered in structured JSON format for Vantage Point Security.",
+        "deliverables": [
+          "Vulnerability reports",
+          "JSON format"
+        ]
+      },
+      {
+        "id": "ecopu",
+        "cat": "White papers",
+        "tone": "gold",
+        "glyph": "WP",
+        "client": "Eco-Pu Pte Ltd",
+        "title": "Tennis court surface white paper",
+        "type": "White paper",
+        "text": "A white paper for Eco-Pu, a tennis court manufacturer, explaining its product to specifiers and buyers.",
+        "deliverables": [
+          "White paper"
+        ]
+      },
+      {
+        "id": "microfocus",
+        "cat": "White papers",
+        "tone": "sky",
+        "glyph": "WP",
+        "client": "Micro Focus",
+        "title": "Technology white paper",
+        "type": "White paper",
+        "text": "A technical white paper written for Micro Focus.",
+        "deliverables": [
+          "White paper"
+        ]
+      },
+      {
+        "id": "matadox",
+        "cat": "White papers",
+        "tone": "ivory",
+        "glyph": "WP",
+        "client": "Matadox",
+        "title": "White paper",
+        "type": "White paper",
+        "text": "A white paper written for Matadox.",
+        "deliverables": [
+          "White paper"
+        ]
+      },
+      {
+        "id": "ising",
+        "cat": "Proposals & copy",
+        "tone": "coral",
+        "glyph": "¶",
+        "client": "i-Sing World",
+        "title": "Business proposal & website content",
+        "type": "Proposal & web copy",
+        "text": "A business proposal and website content for i-Sing World.",
+        "deliverables": [
+          "Business proposal",
+          "Website content"
+        ]
+      },
+      {
+        "id": "weng",
+        "cat": "Proposals & copy",
+        "tone": "ivory",
+        "glyph": "¶",
+        "client": "Weng Stone Pte Ltd",
+        "title": "Business proposal",
+        "type": "Business proposal",
+        "text": "A business proposal written for Weng Stone.",
+        "deliverables": [
+          "Business proposal"
+        ]
+      },
+      {
+        "id": "blackdot",
+        "cat": "Proposals & copy",
+        "tone": "navy",
+        "glyph": "“”",
+        "client": "BlackDot",
+        "title": "Copywriting",
+        "type": "Copywriting",
+        "text": "Copywriting services for BlackDot.",
+        "deliverables": [
+          "Copywriting"
+        ]
+      },
+      {
+        "id": "rapiscan",
+        "cat": "Editing & training",
+        "tone": "gold",
+        "glyph": "✓",
+        "client": "Rapiscan Systems",
+        "title": "Copyediting",
+        "type": "Copyediting",
+        "text": "Copyediting for Rapiscan Systems’ documentation.",
+        "deliverables": [
+          "Copyediting"
+        ]
+      },
+      {
+        "id": "siemens",
+        "cat": "Editing & training",
+        "tone": "sky",
+        "glyph": "SOP",
+        "client": "Siemens Medical Instruments",
+        "title": "Process documentation & training",
+        "type": "Process docs & training",
+        "text": "Process documentation for Siemens Medical Instruments, plus training for the team that uses it.",
+        "deliverables": [
+          "Process documentation",
+          "Training"
+        ]
+      },
+      {
+        "id": "pools",
+        "cat": "Editing & training",
+        "tone": "coral",
+        "glyph": "T",
+        "client": "Singapore Pools",
+        "title": "Documentation templates & training",
+        "type": "Templates & training",
+        "text": "Documentation templates for Singapore Pools, with training so teams write consistently.",
+        "deliverables": [
+          "Documentation templates",
+          "Training"
+        ]
+      },
+      {
+        "id": "cranes",
+        "cat": "Design",
+        "tone": "navy",
+        "glyph": "✦",
+        "client": "Singapore Cranes Association",
+        "title": "Posters, banners, logos & certificates",
+        "type": "Graphic design",
+        "text": "Posters, banners, logos, brochures and certificates for the Singapore Cranes Association.",
+        "deliverables": [
+          "Posters & banners",
+          "Logos",
+          "Brochures",
+          "Certificates"
+        ]
+      },
+      {
+        "id": "ludic",
+        "cat": "Design",
+        "tone": "gold",
+        "glyph": "3×",
+        "client": "Private tutor",
+        "title": "“Ludic in the Box” trifold brochure",
+        "type": "Brochure",
+        "text": "A trifold brochure, “Ludic in the Box”, written and designed for a private tutor.",
+        "deliverables": [
+          "Trifold brochure"
+        ]
+      }
+    ],
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Our roadmap to *clear writing.*",
+      "items": [
+        [
+          "search",
+          "Discovery · Week 1",
+          "We audit your existing documents and interview the people who know the product best."
+        ],
+        [
+          "task",
+          "Planning · Weeks 1–2",
+          "We agree the structure, templates, style guide and review schedule with you."
+        ],
+        [
+          "edit",
+          "Execution · Week 2 onwards",
+          "We write, test every procedure against the real product, and send drafts for review."
+        ],
+        [
+          "refresh",
+          "Maintenance · Ongoing",
+          "As your product changes, we keep the documentation up to date."
+        ]
+      ]
+    },
+    "older": {
+      "label": "See sample PDFs on our portfolio site",
+      "href": "https://sites.google.com/view/techwritingservices"
+    },
+    "cta": {
+      "title": "Need a manual, guide or *white paper?*",
+      "text": "Tell us about your product or document. We’ll reply within 24 hours with a plan, a quote and a free sample page.",
+      "label": "Start your project"
+    },
+    "also": {
+      "label": "Technical writing also delivered for",
+      "names": [
+        "Grass Valley",
+        "ASM Pacific Technology",
+        "Algattas"
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Say hello",
+      "title": "Let’s talk about *your words.*",
+      "lead": "Tell us a little about your project. A real editor, often Geenu, will reply within 24 hours with a personal quote and a free sample. No pressure, no robots."
+    },
+    "methods": [
+      {
+        "icon": "call",
+        "title": "+65 8208 6393",
+        "text": "Call or message, Monday to Saturday",
+        "href": "tel:+6582086393"
+      },
+      {
+        "icon": "mail",
+        "title": "info@thomasecafe.com",
+        "text": "We reply within 24 hours",
+        "href": "mailto:info@thomasecafe.com"
+      },
+      {
+        "icon": "location",
+        "title": "Infopark Road, Kochi, India",
+        "text": "We work remotely with clients everywhere"
+      }
+    ],
+    "clocks": [
+      [
+        "Kochi",
+        "Asia/Kolkata"
+      ],
+      [
+        "Singapore",
+        "Asia/Singapore"
+      ],
+      [
+        "Seoul",
+        "Asia/Seoul"
+      ]
+    ],
+    "form": {
+      "title": "Request your free sample",
+      "steps": [
+        "About you",
+        "Your project",
+        "The details"
+      ],
+      "services": [
+        "Content writing",
+        "Editing & proofreading",
+        "Technical writing",
+        "Translation (KO/ZH/MS ↔ EN)",
+        "English coaching",
+        "Not sure yet, please advise"
+      ],
+      "success": "Thank you, {name}! Your message is with our editors. Expect a personal reply within 24 hours. Meanwhile, why not read today’s Daily Edit?"
+    },
+    "map": {
+      "eyebrow": "Where we are",
+      "title": "Based in Kochi, working with the world.",
+      "text": "Our team works remotely with clients in Singapore, Malaysia, Korea, India and beyond. Time zones have never been a problem for us."
+    },
+    "faq": {
+      "eyebrow": "What happens next",
+      "title": "After you *hit send.*",
+      "items": [
+        [
+          "How quickly will you reply?",
+          "Within 24 hours, with a personal quote and, where possible, a free sample of your document."
+        ],
+        [
+          "Do I need to send the whole document?",
+          "No. A short excerpt is enough for a sample. We’ll ask for the full file once you’re happy with the quote."
+        ],
+        [
+          "How do I pay?",
+          "We confirm payment details with your quote, and our work is covered by a full refund guarantee."
+        ]
+      ]
+    }
+  }
+}

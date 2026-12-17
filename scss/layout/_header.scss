@@ -1,0 +1,74 @@
+@use "../abstracts" as *;
+
+// Announcement strip (sits above the navy header)
+.announce {
+  background: $gold-300; color: $navy-950;
+  font: 600 13px/1.45 $sans; text-align: center; padding: 9px 44px 9px 16px; position: relative;
+  display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap;
+  a { text-decoration: underline; text-underline-offset: 3px; }
+  .x { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: 0; font-size: 18px; color: $navy-950; padding: 4px; }
+  &.gone { display: none; }
+}
+
+// ─── Header: dark navy, everything inverted except the logo ───
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba($navy-950, .97);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  color: $white;
+  border-bottom: 1px solid rgba($white, .08);
+  transition: box-shadow .3s, padding .3s;
+  &.scrolled { box-shadow: 0 14px 40px -18px rgba(0, 0, 0, .55); .hdr { padding-top: 6px; padding-bottom: 6px; } }
+}
+.hdr { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 10px; padding-bottom: 10px; transition: padding .3s $ease; }
+
+.brand {
+  display: inline-flex; align-items: center; flex-shrink: 0;
+  // Full-colour SVG logo on navy: name is part of the logo, so no extra text
+  img { display: block; width: auto; height: 112px; transition: height .3s $ease; }
+  @include down(tablet) { img { height: 96px; } }
+  @include down(mobile) { img { height: 80px; } }
+}
+.site-header.scrolled .brand img { height: 88px; @include down(mobile) { height: 72px; } }
+
+.nav {
+  display: flex; gap: 34px;
+  a {
+    position: relative; padding: 8px 0; font: 600 14px/1.3 $sans; letter-spacing: .01em;
+    color: rgba($white, .74); transition: color .2s;
+    &::after { content: ""; position: absolute; left: 50%; bottom: -2px; width: 18px; height: 2px; border-radius: 2px; background: $gold-300; transform: translateX(-50%) scaleX(0); transition: transform .25s $ease; }
+    &:hover, &[aria-current="page"] { color: $white; &::after { transform: translateX(-50%) scaleX(1); } }
+    &[aria-current="page"] { color: $gold-300; }
+  }
+  @include down(tablet) { display: none; }
+}
+
+.hdr-right { display: flex; align-items: center; gap: 18px; }
+.tel { display: inline-flex; align-items: center; gap: 8px; font: 600 14px/1 $sans; color: $white;
+  .ico { color: $gold-300; font-size: 18px; }
+  @include down(tablet) { display: none; } }
+.hdr-right .btn { @include down(mobile) { display: none; } }
+
+.menu-btn {
+  display: none; width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid rgba($white, .3); background: transparent; color: $white; font-size: 22px;
+  align-items: center; justify-content: center; transition: background .2s;
+  &:hover { background: rgba($white, .08); }
+  @include down(tablet) { display: inline-flex; }
+}
+
+// Mobile drawer
+.drawer {
+  position: fixed; inset: 0; z-index: 90; background: $navy-950; color: $white;
+  padding: 22px 20px 32px; display: flex; flex-direction: column; gap: 26px;
+  transform: translateY(-100%); visibility: hidden; transition: transform .45s $ease, visibility 0s .45s;
+  &.open { transform: none; visibility: visible; transition: transform .45s $ease; }
+  .top { display: flex; justify-content: space-between; align-items: center; .brand img { height: 80px; } }
+  .close { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba($white, .3); background: none; color: $white; font-size: 22px; display: grid; place-items: center; }
+  nav { display: flex; flex-direction: column; }
+  nav a { font: 300 40px/1.3 $serif; padding: 8px 0; border-bottom: 1px solid rgba($white, .1); display: flex; justify-content: space-between; align-items: center;
+    .ico { font-size: 22px; color: $gold-300; opacity: .6; }
+    &[aria-current="page"] { color: $gold-300; font-style: italic; } }
+  .tel { display: inline-flex; }
+  .hello { margin-top: auto; font: italic 400 20px/1.4 $serif; color: rgba($white, .7); }
+}

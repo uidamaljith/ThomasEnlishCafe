@@ -1,0 +1,176 @@
+@use "sass:map";
+@use "sass:list";
+@use "../abstracts" as *;
+
+// ─── Buttons ───
+.btn {
+  --bg: #{$navy-900}; --fg: #{$white};
+  display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; border-radius: $radius-full;
+  background: var(--bg); color: var(--fg); font: 600 16px/1.25 $sans; border: 1.5px solid transparent; white-space: nowrap;
+  transition: background .25s $ease, color .25s $ease, transform .25s $ease, box-shadow .25s $ease, border-color .25s;
+  .ico { font-size: 18px; transition: transform .25s $ease; }
+  &:hover { --bg: #{$gold-500}; --fg: #{$navy-950}; transform: translateY(-2px); box-shadow: 0 12px 28px -8px rgba($navy-950, .35); .ico { transform: translateX(4px); } }
+  &:active { transform: translateY(0) scale(.98); }
+  &.gold { --bg: #{$gold-500}; --fg: #{$navy-950}; &:hover { --bg: #{$gold-300}; } }
+  &.outline { --bg: transparent; --fg: #{$navy-900}; border-color: $navy-900; &:hover { --bg: #{$navy-900}; --fg: #{$white}; } }
+  &.ghost { --bg: transparent; --fg: #{$white}; border-color: rgba($white, .45); &:hover { --bg: #{$white}; --fg: #{$navy-950}; } }
+  &.sm { padding: 12px 20px; font-size: 14px; }
+  &.block { width: 100%; justify-content: center; }
+  &[disabled] { opacity: .5; pointer-events: none; }
+}
+.link {
+  display: inline-flex; align-items: center; gap: 10px; font: 600 16px/1.25 $sans; color: $navy-900; padding-bottom: 6px;
+  background: linear-gradient($gold-500, $gold-500) 0 100% / 100% 1.5px no-repeat; transition: gap .25s $ease, color .25s;
+  &:hover { gap: 14px; color: $gold-500; }
+  .on-dark & { color: $gold-300; }
+}
+
+// ─── Chips ───
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 12px; border-radius: $radius-full;
+  @include eyebrow; font-size: 11.5px; line-height: 1.25; background: $gold-100; color: $navy-900; border: 0;
+  &::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: $gold-500; flex: none; }
+  &.nodot { padding: 7px 14px; &::before { display: none; } }
+  &.navy { background: $navy-900; color: $white; &::before { background: $gold-300; } }
+  &.sky { background: $sky-100; &::before { background: $sky-400; } }
+  &.coral { background: $coral-100; &::before { background: $coral-400; } }
+  &.outline { background: transparent; box-shadow: inset 0 0 0 1px rgba($gold-500, .6); }
+  &.dark { background: transparent; color: $gold-300; box-shadow: inset 0 0 0 1px rgba($gold-300, .5); &::before { background: $gold-300; } }
+}
+button.chip { cursor: pointer; transition: background .2s, color .2s, transform .2s; &:hover { transform: translateY(-1px); } }
+
+// ─── Cover art (typographic placeholders for imagery) ───
+.cover {
+  position: relative; overflow: hidden; isolation: isolate; border-radius: $radius-md; aspect-ratio: 400 / 230;
+  &::before, &::after { content: ""; position: absolute; border-radius: 50%; border: 1px solid; }
+  &::before { width: 55%; aspect-ratio: 1; right: -10%; top: -25%; }
+  &::after { width: 35%; aspect-ratio: 1; left: -10%; bottom: -30%; opacity: .7; }
+  .glyph { position: absolute; right: 7%; bottom: -6%; font: italic 300 clamp(90px, 13vw, 150px) / 1 $serif; transition: transform .6s $ease; }
+  .kick { position: absolute; left: 22px; top: 20px; @include eyebrow; font-size: 11px; }
+  &.navy .kick { color: $gold-300 !important; }
+  @each $name, $t in $tones {
+    &.#{$name} {
+      background: linear-gradient(135deg, list.nth($t, 1), list.nth($t, 2));
+      &::before, &::after { border-color: list.nth($t, 4); }
+      .glyph { color: list.nth($t, 3); }
+      .kick { color: $navy-900; }
+    }
+  }
+}
+
+// ─── Service card ───
+.svc {
+  display: flex; flex-direction: column; gap: 20px; padding: 34px 32px 30px; background: $white; border: 1px solid $mist; border-radius: $radius-lg;
+  transition: transform .35s $ease, background .35s $ease, box-shadow .35s $ease, color .35s, border-color .35s;
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .num { font: 600 14px/1 $sans; color: $gray-400; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15px; }
+  li { display: flex; gap: 10px; align-items: center; .ico { color: $gold-500; font-size: 18px; } }
+  .more { margin-top: auto; padding-top: 18px; border-top: 1px solid $mist; display: flex; align-items: center; gap: 8px; font: 600 15px/1 $sans; color: $navy-900; transition: gap .3s, color .3s; }
+  &:hover { transform: translateY(-6px); background: $navy-900; border-color: $navy-900; color: $white; box-shadow: $shadow-lift;
+    .tile { background: $gold-500; } .t-body { color: rgba($white, .8); } .num, .more { color: $gold-300; } li .ico { color: $gold-300; }
+    .more { gap: 14px; border-color: rgba($white, .15); } }
+}
+.tile { width: 58px; height: 58px; border-radius: $radius-md; background: $gold-100; color: $navy-900; font-size: 26px; @include center-grid; flex: none; transition: background .35s, transform .35s $ease; }
+
+// ─── Post card ───
+.post {
+  display: flex; flex-direction: column; gap: 18px; padding: 12px 12px 24px; background: $white; border: 1px solid $mist; border-radius: $radius-lg;
+  transition: transform .35s $ease, box-shadow .35s $ease;
+  .b { padding: 0 12px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  h3 { @include serif(23px, 1.28, 400, -.012em); margin: 0; a { @include underline-sweep; } }
+  p { margin: 0; }
+  &:hover { transform: translateY(-6px); box-shadow: $shadow-lift; .glyph { transform: scale(1.07) rotate(-3deg); } h3 a { background-size: 100% 1.5px; } }
+  &.hide { display: none; }
+}
+.byline { display: flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 6px; }
+.avatar { width: 32px; height: 32px; border-radius: 50%; background: $navy-900; color: $gold-300; @include center-grid; font: 500 12px/1 $sans; flex: none; }
+
+// ─── FAQ accordion ───
+.faq {
+  details { border-bottom: 1px solid $mist; padding: 24px 0; }
+  summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer; font: 600 19px/1.45 $sans;
+    &::-webkit-details-marker { display: none; }
+    @include down(mobile) { font-size: 17px; } }
+  .tg { width: 40px; height: 40px; border-radius: 50%; border: 1px solid $mist; @include center-grid; flex: none; font-size: 18px; color: $navy-900; transition: background .25s, color .25s, transform .35s $ease, border-color .25s; }
+  details[open] .tg { background: $navy-900; color: $white; border-color: $navy-900; transform: rotate(45deg); }
+  .ans { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s $ease; > div { overflow: hidden; } p { margin: 12px 0 0; color: $gray-600; } }
+  details[open] .ans { grid-template-rows: 1fr; }
+  .bg-cream & details, .bg-white & details { border-color: $mist; }
+}
+
+// ─── CTA box ───
+.cta-box {
+  display: flex; flex-wrap: wrap; gap: 28px 40px; align-items: center; justify-content: space-between; padding: 64px;
+  border-radius: $radius-lg; background: linear-gradient(110deg, $navy-900, $navy-700); color: $white; position: relative; overflow: hidden;
+  &::after { content: ""; position: absolute; right: -80px; top: -120px; width: 360px; height: 360px; border-radius: 50%; border: 1px solid rgba($gold-300, .35); pointer-events: none; }
+  > div { flex: 1 1 480px; }
+  h2 { color: $white; } p { color: rgba($white, .78); margin: 12px 0 0; } .acc { color: $gold-300; }
+  @include down(mobile) { padding: 40px 24px; }
+}
+
+// ─── Forms ───
+.field {
+  label { display: block; font: 600 14px/1.3 $sans; margin-bottom: 8px; i { font-style: normal; color: $gray-400; font-weight: 500; } }
+  input, select, textarea { width: 100%; height: 56px; padding: 0 18px; border-radius: $radius-md; border: 1px solid $mist; background: $white; font-size: 16px; appearance: none; transition: border-color .2s, box-shadow .2s; }
+  select { background: $white url("../icons/svg/chevron-down.svg") no-repeat right 16px center / 18px; color: $navy-900; }
+  textarea { height: 140px; padding: 16px 18px; resize: vertical; }
+  input:focus, select:focus, textarea:focus { outline: 0; border-color: $navy-900; box-shadow: 0 0 0 4px rgba($gold-500, .25); }
+  .err { display: none; margin-top: 6px; font-size: 13px; color: $red-500; }
+  &.invalid { input, select, textarea { border-color: $red-500; } .err { display: block; } }
+  .count { float: right; font-weight: 500; color: $gray-400; font-size: 12px; }
+}
+
+// ─── Toast, back-to-top, loader ───
+.toast {
+  position: fixed; left: 50%; bottom: 28px; z-index: 120; transform: translate(-50%, 30px); opacity: 0; pointer-events: none;
+  display: flex; align-items: center; gap: 10px; background: $navy-950; color: $white; padding: 14px 20px; border-radius: $radius-full;
+  font: 600 14px/1.3 $sans; box-shadow: $shadow-lift; transition: .35s $ease;
+  .ico { color: $gold-300; font-size: 18px; }
+  &.show { opacity: 1; transform: translate(-50%, 0); }
+}
+.to-top {
+  position: fixed; right: 24px; bottom: 24px; z-index: 60; width: 50px; height: 50px; border-radius: 50%; border: 0;
+  background: $gold-500; color: $navy-950; font-size: 20px; @include center-grid; box-shadow: $shadow-lift;
+  opacity: 0; transform: translateY(20px); pointer-events: none; transition: .3s $ease;
+  &.show { opacity: 1; transform: none; pointer-events: auto; }
+  &:hover { background: $gold-300; }
+  svg.ring { position: absolute; inset: -4px; width: 58px; height: 58px; transform: rotate(-90deg); circle { fill: none; stroke: $navy-900; stroke-width: 2; stroke-dasharray: 170; stroke-dashoffset: var(--off, 170); } }
+}
+.loader {
+  min-height: 70vh; display: grid; place-items: center; text-align: center; color: $navy-900;
+  .cup { font-size: 44px; color: $gold-500; margin: 0 auto 14px; animation: steam 1.4s ease-in-out infinite; }
+  p { font: italic 400 22px/1.4 $serif; margin: 0; }
+  small { display: block; margin-top: 6px; color: $gray-400; font-size: 13px; }
+}
+@keyframes steam { 50% { transform: translateY(-6px); opacity: .7; } }
+.noscript { padding: 80px 20px; text-align: center; }
+
+// ─── Before / after compare slider ───
+.compare {
+  position: relative; border-radius: $radius-md; overflow: hidden; background: $gold-100; user-select: none; touch-action: pan-y;
+  .pane { padding: 26px 26px 30px; min-height: 100%; }
+  .pane p { margin: 10px 0 0; font: 400 20px/1.5 $serif; color: $navy-900; }
+  .after { background: $gold-100; }
+  .before { position: absolute; inset: 0; background: $coral-100; clip-path: inset(0 calc(100% - var(--pos, 50%)) 0 0);
+    p { color: $gray-600; text-decoration: line-through; text-decoration-color: rgba($red-500, .6); } }
+  .lbl { @include eyebrow; font-size: 11px; }
+  .before .lbl { color: $red-500; } .after .lbl { color: $gold-500; }
+  .after .lbl { display: block; text-align: right; }
+  .handle { position: absolute; top: 0; bottom: 0; left: clamp(19px, var(--pos, 50%), calc(100% - 19px)); width: 2px; background: $navy-900; transform: translateX(-1px); pointer-events: none;
+    &::after { content: "⟷"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: $navy-900; color: $white; display: grid; place-items: center; font-size: 16px; box-shadow: $shadow-soft; } }
+  input[type=range] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+}
+
+// ─── Modal ───
+.modal {
+  position: fixed; inset: 0; z-index: 110; display: grid; place-items: center; padding: 20px;
+  background: rgba($navy-950, .6); backdrop-filter: blur(6px); opacity: 0; pointer-events: none; transition: opacity .3s;
+  &.open { opacity: 1; pointer-events: auto; .dialog { transform: none; } }
+  .dialog { position: relative; width: min(760px, 100%); max-height: 90vh; overflow: auto; background: $paper; border-radius: $radius-lg; padding: 40px; transform: translateY(24px) scale(.98); transition: transform .35s $ease;
+    @include down(mobile) { padding: 28px 20px; } }
+  .x { position: absolute; right: 18px; top: 18px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid $mist; background: $white; @include center-grid; font-size: 20px; color: $navy-900; }
+  .notes { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px;
+    li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: $gray-600; .ico { color: $gold-500; font-size: 20px; margin-top: 2px; } } }
+}

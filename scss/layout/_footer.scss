@@ -1,0 +1,40 @@
+@use "../abstracts" as *;
+
+.site-footer {
+  background: $navy-950; color: $white; padding: 96px 0 32px;
+  @include down(mobile) { padding-top: 64px; }
+}
+.f-cta {
+  display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end;
+  padding-bottom: 64px; border-bottom: 1px solid rgba($white, .14);
+  h2 { @include serif(68px, 1.08, 300, -.028em); margin: 0; color: $white;
+    @include down(tablet) { font-size: 52px; } @include down(mobile) { font-size: 40px; } }
+  p { margin: 16px 0 0; color: rgba($white, .72); max-width: 560px; }
+  .acc { color: $gold-300; }
+}
+.f-cols {
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.4fr; gap: 48px; padding: 64px 0;
+  border-bottom: 1px solid rgba($white, .14);
+  h3 { @include eyebrow; color: $gold-300; margin: 0 0 18px; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 15px; }
+  ul a { color: rgba($white, .78); transition: color .2s, padding .2s; &:hover { color: $gold-300; padding-left: 4px; } }
+  @include down(tablet) { grid-template-columns: 1fr 1fr; .f-brand, .nl { grid-column: 1 / -1; } }
+  @include down(mobile) { gap: 36px 20px; }
+}
+.f-brand {
+  .brand img { height: 104px; }
+  p { color: rgba($white, .72); font-size: 15px; margin: 20px 0; max-width: 380px; }
+  .contact { display: grid; gap: 12px; font-size: 15px;
+    a, span { display: flex; gap: 10px; align-items: center; } .ico { color: $gold-300; font-size: 18px; } }
+}
+.nl {
+  p { color: rgba($white, .78); font-size: 15px; margin: 0 0 14px; }
+  form { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 18px; border-radius: $radius-full; background: rgba($white, .06); border: 1px solid rgba($white, .2); transition: border-color .2s;
+    &:focus-within { border-color: $gold-300; } }
+  input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; color: $white; font-size: 15px; &::placeholder { color: rgba($white, .5); } }
+  button { width: 42px; height: 42px; border-radius: 50%; border: 0; background: $gold-500; color: $navy-950; @include center-grid; font-size: 18px; transition: transform .25s $ease;
+    &:hover { transform: rotate(-20deg) scale(1.06); } }
+  .msg { margin-top: 10px; font-size: 14px; color: $gold-300; min-height: 20px; }
+}
+.legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 32px; font-size: 13px; color: rgba($white, .55);
+  nav { display: flex; gap: 18px; flex-wrap: wrap; } a:hover { color: $white; } }

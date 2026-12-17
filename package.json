@@ -1,0 +1,20 @@
+{
+  "name": "tec-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thomas English Café: static HTML5 + Sass site with encrypted JSON content",
+  "scripts": {
+    "build:css": "sass scss/main.scss css/main.css --style=compressed --no-source-map",
+    "watch:css": "sass --watch scss/main.scss css/main.css",
+    "build:icons": "node tools/build-icons.cjs",
+    "build:data": "node tools/encrypt-content.mjs",
+    "build": "npm run build:icons && npm run build:data && npm run build:css",
+    "serve": "python -m http.server 5180"
+  },
+  "devDependencies": {
+    "iconsax-react": "0.0.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sass": "^1.83.0"
+  }
+}
