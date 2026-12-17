@@ -69,6 +69,7 @@ The header is dark navy (#00203F). The links, phone number, menu button and site
 - The contact form posts to Contact Form 7 or Gravity Forms REST.
 
 ## Temporary reference site (GitHub Pages)
-`.github/workflows/pages.yml` publishes the public files (HTML, css, js, data, icons, img) on every push to `main`.
+`.github/workflows/pages.yml` publishes the public files (HTML, css, js, data, icons, img) when you run it by hand from the **Actions** tab (**Run workflow**).
+It doesn't run on push, because the repo is private and GitHub Pages on the free plan needs a public repo.
 It also adds a `robots.txt` that blocks search engines while this is a reference build.
 One-time setup: in the GitHub repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.

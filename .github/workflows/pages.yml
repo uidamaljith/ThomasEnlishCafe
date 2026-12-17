@@ -2,9 +2,9 @@
 # Only public files are published: _src/ (plain-text content), scss/, tools/ and node_modules/ are left out.
 name: Deploy reference site to GitHub Pages
 
+# Manual only: the repo is private, and GitHub Pages needs a public repo on the free plan.
+# Run it from the Actions tab once the repo is public (or on a paid plan) and Pages is set to "GitHub Actions".
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
